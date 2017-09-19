@@ -17,3 +17,8 @@ Shell Existentes:
 * Tcsh ("Tenex C shell").
 * ksh ("Korn shell").
 * zsh ("Zero shell").
+
+Puedes cambiar el shell que se ejecuta en el momento ejecutando el programa simplemente donde se encuentre ubicado. El shell estará iniciado cuando lea la configuración del usuario actual y finalmente muestre el indicador tiene el nombre del equipo, la ubicación o directorio actual y finaliza con el tipo de usuario <<$>> normal, <<#>>  
+ root: <<nombre_equipo:ubicacion$ o #>>
+
+
